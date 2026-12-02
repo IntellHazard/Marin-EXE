@@ -4,7 +4,7 @@ A pastel neon Spicetify theme built around the supplied Marin artwork and the SE
 
 ## Palette
 
-Pink and lavender lead, with mint and cyan accents. The theme's Android background is the included `assets/marin-background.webp`.
+Pink and lavender lead, with mint and cyan accents. The theme's Android background is the included `Marinflimsy.png`.
 
 ## Marketplace
 
