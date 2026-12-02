@@ -1,7 +1,7 @@
 {
   "name": "Marin.EXE",
   "description": "Pastel neon pink, peach and mint theme featuring Marin artwork.",
-  "preview": "assets/marin-background.webp",
+  "preview": "Marinflimsy.png",
   "usercss": "user.css",
   "schemes": "color.ini",
   "readme": "README.md",
