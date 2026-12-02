@@ -1,0 +1,8 @@
+/* Marin.EXE — desktop Spicetify styling. Android uses the theme image declared by this theme. */
+:root {
+  --marin-pink: #F7AEE9;
+  --marin-hotpink: #F869D5;
+  --marin-mint: #8FF9E1;
+  --marin-cyan: #64F1FB;
+  --marin-plum: #593B59;
+}
