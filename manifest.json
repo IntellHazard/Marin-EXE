@@ -1,0 +1,20 @@
+{
+  "name": "Marin.EXE",
+  "description": "Pastel neon pink, peach and mint theme featuring Marin artwork.",
+  "preview": "assets/marin-background.webp",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "readme": "README.md",
+  "authors": [
+    {
+      "name": "IntellHazard",
+      "url": "https://github.com/IntellHazard"
+    }
+  ],
+  "tags": [
+    "pink",
+    "anime",
+    "pastel",
+    "neon"
+  ]
+}
