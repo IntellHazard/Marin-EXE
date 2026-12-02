@@ -1,8 +1,400 @@
-/* Marin.EXE — desktop Spicetify styling. Android uses the theme image declared by this theme. */
-:root {
-  --marin-pink: #F7AEE9;
-  --marin-hotpink: #F869D5;
-  --marin-mint: #8FF9E1;
-  --marin-cyan: #64F1FB;
-  --marin-plum: #593B59;
+/* ==========================================
+   SECRET.EXE — Y2K PASTEL ANIME THEME
+   ========================================== */
+
+   :root {
+    --y2k-cyan: #64F1FB;
+    --y2k-mint: #8FF9E1;
+    --y2k-pink: #F7AEE9;
+    --y2k-hotpink: #F869D5;
+    --y2k-neon: #19F8A9;
+    --y2k-peach: #FACEB7;
+    --y2k-plum: #593B59;
+
+    --glass-white: rgba(255,255,255,0.25);
+    --glass-pink: rgba(247,174,233,0.30);
+}
+
+/* Main application background */
+.Root__main-view {
+    background:
+        radial-gradient(
+            ellipse at 20% 10%,
+            rgba(248,105,213,0.32),
+            transparent 48%
+        ),
+        linear-gradient(
+            135deg,
+            #8FF9E1 0%,
+            #64F1FB 55%,
+            #B8F7ED 100%
+        ) !important;
+}
+
+/* Sidebar — aqua glass */
+.Root__left-sidebar {
+    background: rgba(100,241,251,0.72) !important;
+    border: 2px solid rgba(25,248,169,0.8);
+    border-radius: 18px;
+    margin: 8px;
+    backdrop-filter: blur(18px);
+}
+
+/* Top navigation — fake pink window title bar */
+.Root__top-container {
+    background: linear-gradient(
+        100deg,
+        #F869D5,
+        #F7AEE9,
+        #F869D5
+    ) !important;
+
+    border: 2px solid #F7AEE9;
+    border-radius: 18px 18px 8px 8px;
+    margin: 8px 8px 4px;
+    box-shadow: 0 4px 14px rgba(214,106,184,0.25);
+}
+
+/* Main content panels */
+.main-view-container,
+.Root__main-view .main-gridContainer-gridContainer {
+    background: rgba(255,255,255,0.20) !important;
+    border-radius: 18px;
+}
+
+/* Album and playlist cards */
+.main-card-card {
+    background: rgba(247,174,233,0.38) !important;
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 16px !important;
+    backdrop-filter: blur(12px);
+    transition: all 180ms ease;
+}
+
+.main-card-card:hover {
+    background: rgba(248,105,213,0.28) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(214,106,184,0.25);
+}
+
+/* Track list */
+.main-trackList-trackListRow {
+    border-radius: 9px;
+    transition: background 150ms ease;
+}
+
+.main-trackList-trackListRow:hover {
+    background: rgba(248,105,213,0.22) !important;
+}
+
+/* Now playing bar — pink glass */
+.Root__now-playing-bar {
+    background: linear-gradient(
+        90deg,
+        rgba(247,174,233,0.94),
+        rgba(248,105,213,0.78),
+        rgba(247,174,233,0.94)
+    ) !important;
+
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 18px;
+    margin: 6px 8px 8px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 -4px 18px rgba(214,106,184,0.20);
+}
+
+/* Buttons */
+button,
+.main-playButton-PlayButton {
+    border-radius: 12px !important;
+}
+
+.main-playButton-PlayButton {
+    background: #F869D5 !important;
+}
+
+/* Search box */
+.main-topBar-searchBar {
+    background: rgba(255,255,255,0.40) !important;
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 14px !important;
+    backdrop-filter: blur(12px);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(248,105,213,0.65);
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Selection */
+::selection {
+    background: #F869D5;
+    color: white;
+}
+
+
+
+/* ==========================================
+   SECRET.EXE — CUSTOM Y2K WINDOW HEADER
+   ========================================== */
+
+   @import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+
+   .Root__top-container {
+       position: relative !important;
+       padding-top: 38px !important;
+       overflow: visible !important;
+       border: 2px solid #19F8A9 !important;
+       border-radius: 20px 20px 12px 12px !important;
+   }
+   
+   /* Pink gradient title strip */
+   .Root__top-container::before {
+       content: "spotify.exe";
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 36px;
+   
+       display: flex;
+       align-items: center;
+       padding-left: 24px;
+       box-sizing: border-box;
+   
+       background: linear-gradient(
+           90deg,
+           #F869D5,
+           #F7AEE9 55%,
+           #F869D5
+       );
+   
+       border-bottom: 3px solid #19F8A9;
+       border-radius: 16px 16px 0 0;
+   
+       color: #64F1FB;
+       font-family: 'ScreenstarSmallOTW03-Rg', monospace;
+       font-size: 20px;
+       font-weight:400;
+       letter-spacing: 2px;
+   
+       text-shadow: 1px 2px 2px rgba(120,40,100,0.3);
+       z-index: 20;
+       pointer-events: none;
+   }
+   
+   
+
+/* SECRET.EXE — CUSTOM IMAGE CONTROLS */
+
+.Root__top-container::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    right: 14px;
+
+    width: 80px;
+    height: 28px;
+
+    background-image:
+        url("./minimize.png"),
+        url("./maximize.png"),
+        url("./close.png");
+
+    background-repeat: no-repeat;
+
+    background-size:
+        20px 20px,
+        20px 20px,
+        20px 20px;
+
+    background-position:
+        right 52px center,
+        right 26px center,
+        right 0px center;
+
+    z-index: 21;
+    pointer-events: none;
+}
+
+   
+   /* Pixel-style headings */
+   .main-entityHeader-title,
+   .main-home-homeHeader {
+       font-family: 'Silkscreen', monospace !important;
+   }
+   
+   /* Subtle pink glow */
+   .Root__top-container {
+       box-shadow:
+           0 0 8px rgba(248,105,213,0.35),
+           0 4px 15px rgba(25,248,169,0.18) !important;
+   }
+
+
+   /* SECRET.EXE — VIDEO BACKGROUND */
+
+.Root__main-view {
+    background: transparent !important;
+}
+
+.Root__main-view > :not(#secret-exe-video) {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ==========================================
+   SECRET.EXE — TEXT CUSTOMIZATION
+   ========================================== */
+
+/* Liked Songs main heading */
+.main-entityHeader-headerText h1,
+.main-entityHeader-headerText h1 *,
+.main-entityHeader-title,
+.main-entityHeader-title * {
+    color: #89f5ff !important;
+}
+
+/* Liked Songs sticky/top-bar heading */
+.main-entityHeader-topbarTitle {
+    color: #89f5ff !important;
+}
+
+/* Song titles — bold, preserve existing colour */
+.main-trackList-rowTitle,
+.main-trackList-rowTitle a {
+    font-weight: 700 !important;
+}
+
+
+/* All sidebar playlist names */
+p.e-10860-legacy-list-row-title {
+    color: #FFFFFF !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* SONG TITLES — original Spotify font */
+.e-10860-text.encore-text-body-medium.standalone-ellipsis-one-line {
+    font-family: inherit !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    letter-spacing: normal !important;
+}
+
+/* PLAYLIST METADATA — song count, duration, separators */
+.main-entityHeader-contentWrapper .encore-internal-color-text-subdued,
+.main-entityHeader-contentWrapper .encore-internal-color-text-subdued *,
+.main-entityHeader-contentWrapper .encore-text-body-small,
+.main-entityHeader-contentWrapper .encore-text-body-small * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* PLAYLIST PRETITLE */
+.main-entityHeader-pretitle {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Metadata sizing */
+.main-entityHeader-contentWrapper .encore-text-body-small {
+    font-size: 14px !important;
+}
+
+
+/* PLAYLIST OWNER / USERNAME */
+.main-entityHeader-contentWrapper a {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* PLAYLIST METADATA */
+.main-entityHeader-contentWrapper .encore-text-body-small,
+.main-entityHeader-contentWrapper .G4Bdhdhr1iwtto7VqSYS {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+
+/* ==========================================
+   SECRET.EXE — PLAYLIST TAG CHIPS
+   ========================================== */
+
+.e-10860-legacy-chip__inner {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+
+    font-family: inherit !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.5px !important;
+
+    background: rgba(247, 174, 233, 0.28) !important;
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    border-radius: 20px !important;
+
+    padding: 5px 12px !important;
+
+    box-shadow: 0 0 8px rgba(100, 241, 251, 0.18) !important;
+}
+
+/* Give the individual pills some breathing room */
+.e-10860-legacy-chip {
+    margin: 3px 5px !important;
+}
+
+
+
+
+
+
+/* =================================
+   SECRET.EXE — LIKED SONGS
+   ================================= */
+
+/* Search in playlist placeholder */
+.x-filterBox-filterInput::placeholder {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* Search icon */
+.x-filterBox-searchIcon {
+    fill: #FFFFFF !important;
+}
+
+/* Recently added */
+.x-sortBox-sortDropdown,
+.x-sortBox-sortDropdown [data-sortbox-label="true"] {
+    color: #FFFFFF !important;
+}
+
+/* Genre and mood tags */
+.e-101111-legacy-chip,
+.e-101111-legacy-chip__inner {
+    color: #FFFFFF !important;
+}
+
+/* Tag icons and other SVGs */
+.e-101111-legacy-chip svg {
+    fill: #FFFFFF !important;
 }
