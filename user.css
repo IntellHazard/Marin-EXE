@@ -18,6 +18,7 @@
 /* Main application background */
 .Root__main-view {
     background:
+        url("https://raw.githubusercontent.com/IntellHazard/Marin-EXE/main/Marinflimsy.png") center / cover no-repeat fixed,
         radial-gradient(
             ellipse at 20% 10%,
             rgba(248,105,213,0.32),
